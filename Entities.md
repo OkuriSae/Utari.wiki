@@ -1,0 +1,37 @@
+- User
+  - userId
+  - userName
+  - visibility
+  - trustedRate
+- Song
+  - songId
+  - songName
+  - artistName
+  - since
+- SongLink
+  - songLinkId
+  - songId
+  - linkType
+  - linkName
+  - description
+  - url
+- SongTag
+  - songId
+  - TagName
+- Repertory
+  - userId
+  - songId
+  - comment
+  - link
+- Setori
+  - setoriId
+  - userId
+  - setoriName
+  - description
+  - liveUrl
+  - liveDate
+  - visibility
+- SetoriSong
+  - setoriId
+  - songId
+  - index
