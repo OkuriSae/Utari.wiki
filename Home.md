@@ -15,3 +15,9 @@
 
 ## その他機能
   - 自分のレパートリーに、自分の歌ってみた動画のリンクを紐づけられる
+
+# 前進サービス
+https://okurisae.github.io/off-vocal-finder/
+
+# 参考・競合サービス
+https://setori.online/
